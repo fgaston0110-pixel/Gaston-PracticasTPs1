@@ -4,7 +4,7 @@
 const nuevaString = "Alejandro";
 
 // Crea una variable numérica, puede ser cualquier número:
-const nuevoNum = 1999;
+const nuevoNum = 2026;
 
 // Crea una variable booleana:
 const nuevoBool = 'true';
