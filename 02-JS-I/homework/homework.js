@@ -1,7 +1,6 @@
 // En estas primeras 6 preguntas, reemplaza `null` por la respuesta
 
 // Crea una variable "string", puede contener lo que quieras:
-<<<<<<< HEAD
 const nuevaString = "gaston";
 
 // Crea una variable numérica, puede ser cualquier número:
@@ -18,24 +17,6 @@ const nuevaMultiplicacion = 10 * 4 === 40 ;
 
 // Resuelve el siguiente problema matemático:
 const nuevoModulo = 21 % 5 === 1;
-=======
-const nuevaString = null;
-
-// Crea una variable numérica, puede ser cualquier número:
-const nuevoNum = null;
-
-// Crea una variable booleana:
-const nuevoBool = null;
-
-// Resuelve el siguiente problema matemático:
-const nuevaResta = 10 - null === 5;
-
-// Resuelve el siguiente problema matemático:
-const nuevaMultiplicacion = 10 * null === 40 ;
-
-// Resuelve el siguiente problema matemático:
-const nuevoModulo = 21 % 5 === null;
->>>>>>> 7f6e78e74f5ae93a72763fe4083e042b0503f1aa
 
 
 // En los próximos 22 problemas, deberás completar la función.
@@ -47,120 +28,84 @@ const nuevoModulo = 21 % 5 === null;
 function devolverString(str) {
   // "Return" la string provista: str
   // Tu código:
-<<<<<<< HEAD
   return str;
-=======
-  
->>>>>>> 7f6e78e74f5ae93a72763fe4083e042b0503f1aa
 }
 
 function suma(x, y) {
   // "x" e "y" son números
   // Suma "x" e "y" juntos y devuelve el valor
   // Tu código:
-<<<<<<< HEAD
   suma = x + y;
   return suma;
-=======
-  
->>>>>>> 7f6e78e74f5ae93a72763fe4083e042b0503f1aa
 }
 
 function resta(x, y) {
   // Resta "y" de "x" y devuelve el valor
   // Tu código:
-<<<<<<< HEAD
   resta = y - x;
   return resta;
-=======
-  
->>>>>>> 7f6e78e74f5ae93a72763fe4083e042b0503f1aa
 }
 
 function multiplica(x, y) {
   // Multiplica "x" por "y" y devuelve el valor
   // Tu código:
-<<<<<<< HEAD
   multi = x * y;
   return multi;
-=======
-  
->>>>>>> 7f6e78e74f5ae93a72763fe4083e042b0503f1aa
 }
 
 function divide(x, y) {
   // Divide "x" entre "y" y devuelve el valor
   // Tu código:
-<<<<<<< HEAD
   divi = x / y;
   return divi;
-=======
-  
->>>>>>> 7f6e78e74f5ae93a72763fe4083e042b0503f1aa
 }
 
 function sonIguales(x, y) {
   // Devuelve "true" si "x" e "y" son iguales
   // De lo contrario, devuelve "false"
   // Tu código:
-<<<<<<< HEAD
   if (x === y){
     true
   }
   else{
     false
   }
-=======
-  
->>>>>>> 7f6e78e74f5ae93a72763fe4083e042b0503f1aa
 }
 
 function tienenMismaLongitud(str1, str2) {
   // Devuelve "true" si las dos strings tienen la misma longitud
   // De lo contrario, devuelve "false"
   // Tu código:
-<<<<<<< HEAD
   if (str1.length === str2.length){
     true
   }
   else{
     false
   }
-=======
-  
->>>>>>> 7f6e78e74f5ae93a72763fe4083e042b0503f1aa
 }
 
 function menosQueNoventa(num) {
   // Devuelve "true" si el argumento de la función "num" es menor que noventa
   // De lo contrario, devuelve "false"
   // Tu código:
-<<<<<<< HEAD
   if (num < 90){
     true
   }
   else{
     false
   }
-=======
-  
->>>>>>> 7f6e78e74f5ae93a72763fe4083e042b0503f1aa
 }
 
 function mayorQueCincuenta(num) {
   // Devuelve "true" si el argumento de la función "num" es mayor que cincuenta
   // De lo contrario, devuelve "false"
   // Tu código:
-<<<<<<< HEAD
    if (num > 50){
     true
   }
   else{
     false
   }
-=======
-  
->>>>>>> 7f6e78e74f5ae93a72763fe4083e042b0503f1aa
 }
 
 function obtenerResto(x, y) {
@@ -173,7 +118,6 @@ function esPar(num) {
   // Devuelve "true" si "num" es par
   // De lo contrario, devuelve "false"
   // Tu código:
-<<<<<<< HEAD
   if (num % 2 === 0){
     true
   }
@@ -181,9 +125,6 @@ function esPar(num) {
     false
   }
   return (num / 2) === 0;
-=======
-  
->>>>>>> 7f6e78e74f5ae93a72763fe4083e042b0503f1aa
 }
 
 function esImpar(num) {
@@ -335,8 +276,4 @@ module.exports = {
   areaDelTriangulo,
   deEuroAdolar,
   esVocal,
-<<<<<<< HEAD
 };
-=======
-};
->>>>>>> 7f6e78e74f5ae93a72763fe4083e042b0503f1aa
